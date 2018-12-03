@@ -8,3 +8,6 @@ setti upp trunk á öllum skólastofum í vörðuskóla og bjó til öll vlönin
 
 Dagur 3.<br>
 kláraði trunk að fyrsta router og setti þar upp öll subinterfacein, setti default gateway á alla switcha og setti líka ip á management vlönin á öllum switchum.
+
+Dagur 4.<br>
+Kláraði vlönin á Háteigsvegi og Hafnarfirði
