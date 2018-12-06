@@ -11,3 +11,6 @@ kláraði trunk að fyrsta router og setti þar upp öll subinterfacein, setti d
 
 Dagur 4.<br>
 Kláraði vlönin á Háteigsvegi og Hafnarfirði
+
+Dagur 5.<br>
+Setti ip á routerana og gerði dhcp. Setti helper address á switchana.
