@@ -14,3 +14,6 @@ Kláraði vlönin á Háteigsvegi og Hafnarfirði
 
 Dagur 5.<br>
 Setti ip á routerana og gerði dhcp. Setti helper address á switchana.
+
+Dagur 6.<br>
+Gerði access-lista og lagaði tengingu á main switch. Gerði líka security á 2 switchum.
